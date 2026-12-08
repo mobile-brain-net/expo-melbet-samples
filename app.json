@@ -41,7 +41,10 @@
       "policy": "appVersion"
     },
     "updates": {
-      "url": "https://u.expo.dev/a0fc0bbf-8da5-45c3-b981-b3273978ff3d"
+      "url": "https://u.expo.dev/a0fc0bbf-8da5-45c3-b981-b3273978ff3d",
+      "requestHeaders": {
+        "expo-channel-name": "production"
+      }
     },
     "extra": {
       "eas": {
