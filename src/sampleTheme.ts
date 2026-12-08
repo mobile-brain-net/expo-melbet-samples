@@ -1,4 +1,4 @@
-export const theme = {
+export const sampleTheme = {
   black: "#0A0A0A",
   yellow: "#FFC800",
   white: "#FFFFFF",

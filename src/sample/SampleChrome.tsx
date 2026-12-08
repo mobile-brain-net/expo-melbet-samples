@@ -3,8 +3,8 @@ import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { theme } from "../theme";
-import { HeaderMark } from "./HeaderMark";
+import { sampleTheme } from "../sampleTheme";
+import { SampleHeaderMark } from "./SampleHeaderMark";
 import type { SampleTrayStack } from "./routes";
 
 export function SampleHeader({
@@ -18,7 +18,7 @@ export function SampleHeader({
 }) {
   return (
     <View style={styles.bar}>
-      <HeaderMark />
+      <SampleHeaderMark />
       <Text style={styles.title}>{title}</Text>
       <Pressable
         onPress={onAction}
@@ -48,17 +48,17 @@ export function useScreenInset() {
 export const screenStyles = StyleSheet.create({
   root: {
     flex: 1,
-    backgroundColor: theme.black,
+    backgroundColor: sampleTheme.black,
   },
   count: {
-    color: theme.white,
+    color: sampleTheme.white,
     fontSize: 22,
     fontWeight: "600",
     textAlign: "center",
     marginBottom: 16,
   },
   button: {
-    backgroundColor: theme.yellow,
+    backgroundColor: sampleTheme.yellow,
     borderRadius: 16,
     minHeight: 56,
     alignItems: "center",
@@ -72,7 +72,7 @@ export const screenStyles = StyleSheet.create({
     opacity: 0.82,
   },
   buttonText: {
-    color: theme.black,
+    color: sampleTheme.black,
     fontSize: 17,
     fontWeight: "700",
   },
@@ -89,7 +89,7 @@ const styles = StyleSheet.create({
   },
   title: {
     flex: 1,
-    color: theme.white,
+    color: sampleTheme.white,
     fontSize: 20,
     fontWeight: "700",
   },
@@ -98,7 +98,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 4,
   },
   actionText: {
-    color: theme.yellow,
+    color: sampleTheme.yellow,
     fontSize: 17,
     fontWeight: "700",
   },

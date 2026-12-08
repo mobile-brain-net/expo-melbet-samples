@@ -1,7 +1,7 @@
 import { StyleSheet, View } from "react-native";
 import { WebView } from "react-native-webview";
 
-import { theme } from "../theme";
+import { sampleTheme } from "../sampleTheme";
 import { renderSamplePage } from "./renderSamplePage";
 import { SampleHeader, useSampleNav, useScreenInset } from "./SampleChrome";
 import { useSampleCup } from "./useSampleCup";
@@ -32,10 +32,10 @@ export function SamplePageScreen() {
 const styles = StyleSheet.create({
   root: {
     flex: 1,
-    backgroundColor: theme.black,
+    backgroundColor: sampleTheme.black,
   },
   page: {
     flex: 1,
-    backgroundColor: theme.black,
+    backgroundColor: sampleTheme.black,
   },
 });

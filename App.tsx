@@ -8,7 +8,7 @@ import { CupListScreen } from "./src/sample/CupListScreen";
 import { SamplePageScreen } from "./src/sample/SamplePageScreen";
 import type { SampleTrayStack } from "./src/sample/routes";
 import { TrayScreen } from "./src/sample/TrayScreen";
-import { theme } from "./src/theme";
+import { sampleTheme } from "./src/sampleTheme";
 
 const Stack = createNativeStackNavigator<SampleTrayStack>();
 
@@ -16,25 +16,25 @@ const navTheme: Theme = {
   ...DefaultTheme,
   colors: {
     ...DefaultTheme.colors,
-    background: theme.black,
-    card: theme.black,
-    text: theme.white,
-    primary: theme.yellow,
-    border: theme.black,
-    notification: theme.yellow,
+    background: sampleTheme.black,
+    card: sampleTheme.black,
+    text: sampleTheme.white,
+    primary: sampleTheme.yellow,
+    border: sampleTheme.black,
+    notification: sampleTheme.yellow,
   },
 };
 
 export default function App() {
   return (
-    <GestureHandlerRootView style={{ flex: 1, backgroundColor: theme.black }}>
+    <GestureHandlerRootView style={{ flex: 1, backgroundColor: sampleTheme.black }}>
       <SafeAreaProvider>
         <NavigationContainer theme={navTheme}>
           <StatusBar style="light" />
           <Stack.Navigator
             screenOptions={{
               headerShown: false,
-              contentStyle: { backgroundColor: theme.black },
+              contentStyle: { backgroundColor: sampleTheme.black },
             }}
           >
             <Stack.Screen name="Tray" component={TrayScreen} />

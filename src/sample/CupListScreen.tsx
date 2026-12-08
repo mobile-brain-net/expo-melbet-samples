@@ -1,6 +1,6 @@
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 
-import { theme } from "../theme";
+import { sampleTheme } from "../sampleTheme";
 import {
   SampleHeader,
   screenStyles,
@@ -24,7 +24,7 @@ function MiniCup({ sample }: { sample: SampleKind | null }) {
       <View
         style={[
           styles.well,
-          { backgroundColor: sample == null ? theme.well : WELL[sample] },
+          { backgroundColor: sample == null ? sampleTheme.well : WELL[sample] },
         ]}
       />
     </View>
@@ -64,7 +64,7 @@ export function CupListScreen() {
 
 const styles = StyleSheet.create({
   lead: {
-    color: theme.white,
+    color: sampleTheme.white,
     fontSize: 16,
     marginBottom: 8,
   },
@@ -78,14 +78,14 @@ const styles = StyleSheet.create({
   },
   line: {
     flex: 1,
-    color: theme.white,
+    color: sampleTheme.white,
     fontSize: 18,
   },
   rim: {
     width: 36,
     height: 36,
     borderRadius: 18,
-    backgroundColor: theme.white,
+    backgroundColor: sampleTheme.white,
     alignItems: "center",
     justifyContent: "center",
   },

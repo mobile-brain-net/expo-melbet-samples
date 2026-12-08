@@ -1,7 +1,7 @@
 import { Canvas, Path, Skia } from "@shopify/react-native-skia";
 import { useMemo } from "react";
 
-import { theme } from "../theme";
+import { sampleTheme } from "../sampleTheme";
 import type { SampleCup, SampleKind } from "./types";
 
 type Ink = {
@@ -97,7 +97,7 @@ function sampleMarks(sample: SampleKind, cx: number, cy: number, radius: number)
     { path: circle(cx, cy + radius * 0.06, radius * 0.34), color: "#6A4E0C" },
     {
       path: circle(cx - radius * 0.16, cy - radius * 0.18, radius * 0.12),
-      color: theme.white,
+      color: sampleTheme.white,
       opacity: 0.8,
     },
   ];
@@ -127,7 +127,7 @@ function buildTray(cups: SampleCup[], width: number, height: number) {
       shadow: circle(cx, cy + radius * 0.14, radius * 0.92),
       rim: circle(cx, cy, radius),
       well: circle(cx, cy, wellRadius),
-      wellColor: cup.sample == null ? theme.well : FILLS[cup.sample],
+      wellColor: cup.sample == null ? sampleTheme.well : FILLS[cup.sample],
       shinePath: shine(cx, cy - wellRadius * 0.08, wellRadius * 0.72),
       marks,
     };
@@ -136,7 +136,7 @@ function buildTray(cups: SampleCup[], width: number, height: number) {
   return { tray, lip, drawn };
 }
 
-export function TrayPicture({
+export function SampleTrayPicture({
   cups,
   width,
   height,
@@ -152,10 +152,10 @@ export function TrayPicture({
 
   return (
     <Canvas style={{ width, height }}>
-      <Path path={picture.tray} color={theme.yellow} />
+      <Path path={picture.tray} color={sampleTheme.yellow} />
       <Path
         path={picture.lip}
-        color={theme.black}
+        color={sampleTheme.black}
         style="stroke"
         strokeWidth={3}
         opacity={0.16}
@@ -164,12 +164,12 @@ export function TrayPicture({
         <Path
           key={`shadow-${cup.slot}`}
           path={cup.shadow}
-          color={theme.black}
+          color={sampleTheme.black}
           opacity={0.16}
         />
       ))}
       {picture.drawn.map((cup) => (
-        <Path key={`rim-${cup.slot}`} path={cup.rim} color={theme.white} />
+        <Path key={`rim-${cup.slot}`} path={cup.rim} color={sampleTheme.white} />
       ))}
       {picture.drawn.map((cup) => (
         <Path key={`well-${cup.slot}`} path={cup.well} color={cup.wellColor} />
@@ -190,7 +190,7 @@ export function TrayPicture({
         <Path
           key={`shine-${cup.slot}`}
           path={cup.shinePath}
-          color={theme.white}
+          color={sampleTheme.white}
           style="stroke"
           strokeWidth={2}
           opacity={0.75}

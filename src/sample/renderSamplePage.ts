@@ -1,4 +1,4 @@
-import { theme } from "../theme";
+import { sampleTheme } from "../sampleTheme";
 import type { SampleCup } from "./types";
 import { cupLine, sampleCountWords } from "./words";
 
@@ -21,9 +21,9 @@ export function renderSamplePage(cups: readonly SampleCup[], filledCount: number
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <style>
-  body { margin: 0; padding: 24px 20px 48px; background: ${theme.black}; color: ${theme.white}; font-family: sans-serif; }
+  body { margin: 0; padding: 24px 20px 48px; background: ${sampleTheme.black}; color: ${sampleTheme.white}; font-family: sans-serif; }
   h1 { font-size: 28px; margin: 0 0 8px; }
-  .lead { color: ${theme.yellow}; font-size: 16px; margin: 0; }
+  .lead { color: ${sampleTheme.yellow}; font-size: 16px; margin: 0; }
   ul { list-style: none; padding: 0; margin: 16px 0 0; }
   li { padding: 12px 0; border-top: 1px solid rgba(255,200,0,0.35); font-size: 18px; font-weight: 700; }
 </style>

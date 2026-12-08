@@ -1,7 +1,7 @@
 import { Canvas, Path, Skia } from "@shopify/react-native-skia";
 import { useMemo } from "react";
 
-import { theme } from "../theme";
+import { sampleTheme } from "../sampleTheme";
 
 const MARK = 28;
 
@@ -23,11 +23,11 @@ function blockMark() {
   return builder.build();
 }
 
-export function HeaderMark() {
+export function SampleHeaderMark() {
   const path = useMemo(() => blockMark(), []);
   return (
     <Canvas style={{ width: MARK, height: MARK }}>
-      <Path path={path} color={theme.white} />
+      <Path path={path} color={sampleTheme.white} />
     </Canvas>
   );
 }

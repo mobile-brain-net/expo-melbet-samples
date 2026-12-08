@@ -7,7 +7,7 @@ import {
   useSampleNav,
   useScreenInset,
 } from "./SampleChrome";
-import { TrayPicture } from "./TrayPicture";
+import { SampleTrayPicture } from "./SampleTrayPicture";
 import { useSampleCup } from "./useSampleCup";
 import { sampleCountWords } from "./words";
 
@@ -38,7 +38,7 @@ export function TrayScreen() {
         }}
       >
         <Text style={screenStyles.count}>{sampleCountWords(filledCount)}</Text>
-        <TrayPicture cups={cups} width={trayWidth} height={trayHeight} />
+        <SampleTrayPicture cups={cups} width={trayWidth} height={trayHeight} />
       </ScrollView>
       <View
         style={{
