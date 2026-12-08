@@ -5,6 +5,7 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 
 import { CupListScreen } from "./src/sample/CupListScreen";
+import { SamplePageScreen } from "./src/sample/SamplePageScreen";
 import type { SampleTrayStack } from "./src/sample/routes";
 import { TrayScreen } from "./src/sample/TrayScreen";
 import { theme } from "./src/theme";
@@ -38,6 +39,7 @@ export default function App() {
           >
             <Stack.Screen name="Tray" component={TrayScreen} />
             <Stack.Screen name="Cups" component={CupListScreen} />
+            <Stack.Screen name="SamplePage" component={SamplePageScreen} />
           </Stack.Navigator>
         </NavigationContainer>
       </SafeAreaProvider>

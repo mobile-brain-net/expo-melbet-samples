@@ -71,6 +71,14 @@ export function TrayScreen() {
         >
           <Text style={screenStyles.buttonText}>Tip the last cup</Text>
         </Pressable>
+        <Pressable
+          onPress={() => navigation.navigate("SamplePage")}
+          accessibilityRole="button"
+          accessibilityLabel="Open the tray"
+          style={({ pressed }) => [screenStyles.button, pressed && screenStyles.buttonPressed]}
+        >
+          <Text style={screenStyles.buttonText}>Open the tray</Text>
+        </Pressable>
       </View>
     </View>
   );
